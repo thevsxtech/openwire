@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — OpenWire 开讯</title>
-<meta name="description" content="OpenWire privacy policy. No account, no ads, no tracking. Stories are fetched and summarized on your device; your library syncs only through your own iCloud.">
+<meta name="description" content="OpenWire privacy policy. No account, no ads, no tracking; anonymous usage statistics only. Stories are fetched and summarized on your device; your library syncs only through your own iCloud.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -43,18 +43,22 @@
   <a class="home" href="index.html">OpenWire 开讯</a>
   <img class="logo" src="icon.png" alt="OpenWire app icon">
   <h1>Privacy Policy<small>隐私政策</small></h1>
-  <p>Last updated: November 21, 2026</p>
+  <p>Last updated: December 11, 2026</p>
 </header>
 
 <main>
 
   <div class="summary-box">
-    <p><strong>The short version:</strong> OpenWire collects no personal data. There's no account, no ads and no third-party analytics or tracking, and we run no servers. Your device reads public news sources directly and summarizes them on the device. Your saved stories, reading history and settings stay on your device and, if you use iCloud, sync through your own private iCloud account — which we cannot access.</p>
-    <p>简要说明：开讯不收集任何个人数据。无需注册、无广告、无第三方统计或追踪，我们也没有服务器。新闻由你的设备直接从公开来源读取并在本机生成摘要；收藏、阅读记录和设置只保存在你的设备上，开启 iCloud 时仅通过你自己的私有 iCloud 同步，我们无法访问。</p>
+    <p><strong>The short version:</strong> There's no account and no ads, and we run no servers. The only data that leaves your device for us is anonymous usage statistics — which screens and features are used — collected with Google Analytics for Firebase. Your device reads public news sources directly and summarizes them on the device. Your saved stories, reading history and settings stay on your device and, if you use iCloud, sync through your own private iCloud account — which we cannot access.</p>
+    <p>简要说明：无需注册、无广告，我们也没有服务器。唯一发送给我们的数据是匿名使用统计（使用了哪些页面和功能），通过 Google Analytics for Firebase 收集。新闻由你的设备直接从公开来源读取并在本机生成摘要；收藏、阅读记录和设置只保存在你的设备上，开启 iCloud 时仅通过你自己的私有 iCloud 同步，我们无法访问。</p>
   </div>
 
   <h2>1. Information We Collect <span class="zh">我们收集的信息</span></h2>
-  <p>None. We don't ask for an account and don't collect your name, email, location, contacts, photos, advertising identifier or any other personal information. We have no server that could receive it.</p>
+  <p>We don't ask for an account and don't collect your name, email, location, contacts, photos or advertising identifier. The only data collected is anonymous usage statistics:</p>
+  <p>We use Google Analytics for Firebase to count which features are used, so we know what to improve. It records app events — screens opened, stories opened and read, saves, shares, briefing and check-in use, reminder settings and purchases — together with a random app ID (reset when you delete the app), device model, iOS and app version, approximate country and session timing. It never receives your name, email, what you type into search, your RSS sources, alert keywords or the advertising identifier (IDFA); it isn't used for advertising and doesn't track you across other companies' apps or websites. Google processes this data on our behalf under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p class="zh">我们使用 Google Analytics for Firebase 统计各功能的使用情况，以便改进应用。它记录应用内事件（打开的页面、打开和阅读的文章、收藏、分享、简报与打卡、提醒设置和购买），以及随机的应用 ID（删除应用后重置）、设备型号、iOS 与应用版本、大致国家/地区和使用时长。它不会获得你的姓名、邮箱、你输入的搜索内容、RSS 来源、提醒关键词或广告标识符（IDFA），不用于广告，也不会跨其他公司的应用或网站追踪你。数据由 Google 代表我们按其隐私政策处理。</p>
+  <p>You can turn this off at any time in Settings › About › Share usage analytics. When it's off, no usage statistics are sent.</p>
+  <p class="zh">你可以随时在 设置 › 关于 › 分享使用统计 中关闭；关闭后不再发送任何使用统计。</p>
 
   <h2>2. How Stories Are Loaded <span class="zh">内容如何加载</span></h2>
   <p>To show you news, your device connects directly to public websites and feeds — for example Anthropic, OpenAI, Hacker News (via the Algolia API), InfoQ, arXiv, Hugging Face, DEV Community, GitHub, TechCrunch and the other sources listed in the app, plus any RSS sources you add yourself. As with any web request, those sites receive standard technical information such as your IP address and the app's user agent, under their own privacy policies. No information about you is added to these requests.</p>
@@ -65,12 +69,12 @@
   <table>
     <tr><th>Data</th><th>Purpose</th><th>Where</th></tr>
     <tr><td>Cached stories and their summaries</td><td>Open instantly and work offline</td><td>Device only</td></tr>
-    <tr><td>Saved stories (Pro)</td><td>Read them any time, even after they leave the feed</td><td>Device + your iCloud</td></tr>
+    <tr><td>Saved stories</td><td>Read them any time, even after they leave the feed</td><td>Device + your iCloud</td></tr>
     <tr><td>Which stories you've read</td><td>Dim read stories and track the daily briefing</td><td>Device + your iCloud</td></tr>
     <tr><td>Check-in streak</td><td>Show your streak</td><td>Device + your iCloud</td></tr>
     <tr><td>Your RSS sources and alert keywords (Pro)</td><td>Fetch your sources and match alerts</td><td>Device + your iCloud</td></tr>
     <tr><td>Settings: theme, reading language, reminder time</td><td>Remember your preferences</td><td>Device only</td></tr>
-    <tr><td>Anonymous in-app usage counts (e.g. screens opened)</td><td>Shown only in a diagnostics panel; never uploaded</td><td>Device only</td></tr>
+    <tr><td>Anonymous in-app usage counts (e.g. screens opened)</td><td>Diagnostics panel, and usage statistics (section 1)</td><td>Device + Google Analytics for Firebase</td></tr>
   </table>
   <p>iCloud sync uses Apple's CloudKit private database and iCloud key-value storage in your own Apple Account. Only you can access that data; we can't see it. If you're not signed in to iCloud, everything stays on the device.</p>
 
@@ -81,13 +85,13 @@
   <p>The daily briefing reminder and keyword alerts are local notifications created on your device — we don't operate a push server. With Background App Refresh on, iOS may occasionally wake the app to check your sources for new stories; this happens on your device.</p>
 
   <h2>6. In-App Purchase <span class="zh">应用内购买</span></h2>
-  <p>OpenWire Pro is an optional one-time purchase handled entirely by Apple's App Store (StoreKit). We never receive your name, Apple Account or payment details; the app only checks with Apple, on your device, whether Pro has been purchased. See <a href="https://www.apple.com/legal/privacy/en-ww/">Apple's Privacy Policy</a>.</p>
+  <p>OpenWire Pro is optional — a yearly subscription (with a free trial) or a one-time purchase — handled entirely by Apple's App Store (StoreKit). We never receive your name, Apple Account or payment details; the app only checks with Apple, on your device, whether Pro is active. See <a href="https://www.apple.com/legal/privacy/en-ww/">Apple's Privacy Policy</a>.</p>
 
   <h2>7. Data Sharing <span class="zh">数据共享</span></h2>
-  <p>We don't have your data, so we never sell, rent or share it.</p>
+  <p>We never sell, rent or share your data. The anonymous usage statistics are processed only by Google as our analytics provider.</p>
 
   <h2>8. Children's Privacy <span class="zh">儿童隐私</span></h2>
-  <p>OpenWire is a news app for professionals and isn't directed at children. It collects no personal information from anyone, including children under 13.</p>
+  <p>OpenWire is a news app for professionals and isn't directed at children. It doesn't knowingly collect personal information from children under 13.</p>
 
   <h2>9. Your Choices &amp; Deleting Your Data <span class="zh">你的选择与数据删除</span></h2>
   <ul>
@@ -95,6 +99,7 @@
     <li><strong>Remove a saved story:</strong> swipe it left in Settings › Library › Saved, or tap the bookmark again.</li>
     <li><strong>Remove your sources or keywords:</strong> swipe to delete in Settings › Pro.</li>
     <li><strong>iCloud data:</strong> iOS Settings › [your name] › iCloud › Manage Storage › OpenWire.</li>
+    <li><strong>Usage statistics:</strong> Settings › About › Share usage analytics.</li>
     <li><strong>Uninstall:</strong> deleting the app removes all of its data from your device.</li>
   </ul>
 
